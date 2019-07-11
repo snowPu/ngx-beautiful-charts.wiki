@@ -1,4 +1,4 @@
-![Clustered Bar Chart in Angular](https://github.com/snowPu/ngx-beautiful-charts/blob/master/chart-images/clustered-bar-chart.png)
+![Clustered Bar Chart](https://github.com/snowPu/ngx-beautiful-charts/blob/master/chart-images/clustered-bar-chart.png)
 
 #### TypeScript:
 ```
