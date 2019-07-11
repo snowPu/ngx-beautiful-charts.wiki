@@ -8,3 +8,5 @@
 * [Donut Chart](https://github.com/snowPu/ngx-beautiful-charts/wiki/Donut-Chart)
 * [Sunburst Chart](https://github.com/snowPu/ngx-beautiful-charts/wiki/Sunburst-Chart)
 * [Gantt Chart](https://github.com/snowPu/ngx-beautiful-charts/wiki/Gantt-Chart)
+
+### [https://github.com/snowPu/ngx-beautiful-charts/wiki/Color-Schemes](Color Schemes)
