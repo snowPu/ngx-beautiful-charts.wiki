@@ -9,3 +9,4 @@
   * [Sunburst Chart](https://github.com/snowPu/ngx-beautiful-charts/wiki/Sunburst-Chart)
   * [Gantt Chart](https://github.com/snowPu/ngx-beautiful-charts/wiki/Gantt-Chart)
 * ### [Color Schemes](https://github.com/snowPu/ngx-beautiful-charts/wiki/Color-Schemes)
+* ### [What's next?](https://github.com/snowPu/ngx-beautiful-charts/wiki/Whats-next)
