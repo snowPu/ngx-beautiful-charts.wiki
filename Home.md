@@ -15,5 +15,5 @@ Started out initially as an interesting way to pass time, NgxBeautifulCharts tur
 * Sunburst Chart
 * Gantt Chart
 
-# [https://github.com/snowPu/ngx-beautiful-charts/wiki/What's-next%3F](What's next?)
+# [What's next?](https://github.com/snowPu/ngx-beautiful-charts/wiki/What's-next%3F)
 
