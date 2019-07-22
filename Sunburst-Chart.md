@@ -59,7 +59,6 @@ sunburstChartData = [
 
 #### HTML:
 ```
-<ngx-beautiful-charts [width]="700"
-[data]="sunburstChartData" colorScheme="cool"
-chartType="sunburst-chart"></ngx-beautiful-charts>
+<ngx-sunburst-chart [width]="700"
+[data]="sunburstChartData" colorScheme="cool"></ngx-sunburst-chart>
 ```
