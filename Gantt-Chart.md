@@ -69,7 +69,6 @@ ganttChartData = [
 
 #### HTML:
 ```
-<ngx-beautiful-charts [width]="1100"
-[data]="ganttChartData" colorScheme="cool"
-chartType="gantt-chart"></ngx-beautiful-charts>
+<ngx-gantt-chart [width]="1100"
+[data]="ganttChartData" colorScheme="cool"></ngx-gantt-chart>
 ```
