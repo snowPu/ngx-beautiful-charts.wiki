@@ -33,7 +33,6 @@ pieChartData = [
 
 #### HTML:
 ```
-<ngx-beautiful-charts [width]="800"
-[data]="pieChartData"
-chartType="pie-chart"></ngx-beautiful-charts>
+<ngx-pie-chart [width]="800"
+[data]="pieChartData" colorScheme="colorful"></ngx-pie-chart>
 ```
