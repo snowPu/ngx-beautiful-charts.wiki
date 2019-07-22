@@ -16,6 +16,7 @@ Started out initially as an interesting way to pass time, NgxBeautifulCharts tur
 * Donut Chart
 * Sunburst Chart
 * Gantt Chart
+* Timeline Chart
 
 # [What's next?](https://github.com/snowPu/ngx-beautiful-charts/wiki/What's-next%3F)
 
