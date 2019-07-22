@@ -24,12 +24,10 @@ barChartData = [
 
 #### HTML:
 ```
-<ngx-beautiful-charts [width]="800" [height]="400"
-[displayXAxis]="true" colorScheme="cool"
-[displayYAxis]="true"
+<ngx-bar-chart [width]="1100" [height]="400"
 xAxisTitle="City"
 yAxisTitle="Value"
 [data]="barChartData"
-chartType="bar-chart" [showGridLines]="false"
-color="#1166ee"></ngx-beautiful-charts>
+[showGridLines]="false"
+color="#1166ee"></ngx-bar-chart>
 ```
