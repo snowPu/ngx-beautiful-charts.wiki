@@ -33,7 +33,6 @@ donutChartData = [
 
 #### HTML:
 ```
-<ngx-beautiful-charts [width]="800"
-[data]="donutChartData"
-chartType="donut-chart"></ngx-beautiful-charts>
+<ngx-donut-chart [width]="800"
+[data]="donutChartData" colorScheme="colorful"></ngx-donut-chart>
 ```
