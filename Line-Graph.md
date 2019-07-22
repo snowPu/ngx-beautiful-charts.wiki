@@ -19,17 +19,15 @@ lineData = [
 
 #### HTML:
 ```
-<ngx-beautiful-charts [width]="800" [height]="400" 
+<ngx-line-graph
+[width]="800" [height]="400"
 [minX]="0" [maxX]="100" 
 [minY]="0" [maxY]="50" 
 [gridPrecisionX]="10" 
 [gridPrecisionY]="10"
-[displayXAxis]="true"
-[displayYAxis]="true"
 xAxisTitle="Time"
 yAxisTitle="Distance"
 [data]="lineData"
-chartType="line-graph"
-color="#ff4444"></ngx-beautiful-charts>
+color="#ff4444"></ngx-line-graph>
 ```
 
