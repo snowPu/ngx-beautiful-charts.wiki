@@ -74,11 +74,8 @@ clusteredBarChartData = [
 
 #### HTML:
 ```
-<ngx-beautiful-charts [width]="1100" [height]="400"
-[displayXAxis]="true"
-[displayYAxis]="true"
+<ngx-clustered-bar-chart [width]="1100" [height]="400"
 xAxisTitle="City"
 yAxisTitle="Value"
-[data]="clusteredBarChartData"
-chartType="clustered-bar-chart"></ngx-beautiful-charts>
+[data]="clusteredBarChartData"></ngx-clustered-bar-chart>
 ```
