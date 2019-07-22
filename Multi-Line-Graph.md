@@ -29,11 +29,12 @@ multiLineData = [
 
 #### HTML:
 ```
-<ngx-beautiful-charts [width]="1100" [height]="400" 
-[minX]="0" [maxX]="100" [minY]="0" [maxY]="50" 
-[gridPrecisionX]="10" [gridPrecisionY]="10"
-[displayXAxis]="true" [displayYAxis]="true"
-xAxisTitle="Time" yAxisTitle="Distance"
-[data]="multiLineData" chartType="multi-line-graph">
-</ngx-beautiful-charts>
+<ngx-multi-line-graph [width]="1100" [height]="400" 
+[minX]="0" [maxX]="100" 
+[minY]="0" [maxY]="50" 
+[gridPrecisionX]="10" 
+[gridPrecisionY]="10"
+xAxisTitle="Time"
+yAxisTitle="Distance"
+[data]="multiLineData"></ngx-multi-line-graph>
 ```
