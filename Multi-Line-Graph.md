@@ -39,4 +39,4 @@ yAxisTitle="Distance"
 [data]="multiLineData"></ngx-multi-line-graph>
 ```
 
-**Note ** Instead of setting color of every line, as in the above example, you could also just set the attribute [colorScheme] to one of the available color schemes. [List of available color schemes](https://github.com/snowPu/ngx-beautiful-charts/wiki/Color-Schemes)
+** Note ** Instead of setting color of every line, as in the above example, you could also just set the attribute [colorScheme] to one of the available color schemes. [List of available color schemes](https://github.com/snowPu/ngx-beautiful-charts/wiki/Color-Schemes)
