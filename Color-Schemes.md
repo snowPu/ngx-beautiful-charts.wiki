@@ -1,6 +1,6 @@
 For any of the charts you can use one of the color schemes offered. I'll bring in more color schemes. Please feel free to recommend more :)
 
-### Color Schemes offered:
+* ### Color Schemes offered:
 
 #### colorful
 > '#EAC435', '#345995', '#03CEA4', '#FF6B6B', '#CA1551', '#3A3335', '#FFE19C', '#C1FFF2', '#511730', '#8789C0'
@@ -17,7 +17,7 @@ For any of the charts you can use one of the color schemes offered. I'll bring i
 ```
 
 
-### Custom Color Schemes
+* ### Custom Color Schemes
 
 You can define your own color scheme and use it instead of one of the offered ones.
 
@@ -34,7 +34,7 @@ customColorScheme = [
 [data]="pieChartData" [customColorScheme]="customColorScheme"></ngx-pie-chart>
 ```
 
-### Set colors in your data
+* ### Set colors in your data
 
 You can set colors within your data too. If this is done, this will take preference over any color scheme that you mention. This is how you set colors for data:
 ```
