@@ -33,6 +33,7 @@ customColorScheme = [
 <ngx-pie-chart [width]="800"
 [data]="pieChartData" [customColorScheme]="customColorScheme"></ngx-pie-chart>
 ```
+<br/>
 
 ## Set colors in your data
 
