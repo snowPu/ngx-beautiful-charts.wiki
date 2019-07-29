@@ -13,7 +13,8 @@ For any of the charts you can use one of the color schemes offered. I'll bring i
 
 #### How to use?
 ```<ngx-donut-chart [width]="800"
-[data]="donutChartData" colorScheme="colorful"></ngx-donut-chart>```
+[data]="donutChartData" colorScheme="colorful"></ngx-donut-chart>
+```
 
 
 ### Custom Color Schemes
