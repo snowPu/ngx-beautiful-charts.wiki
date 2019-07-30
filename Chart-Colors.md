@@ -14,7 +14,8 @@ For any of the charts you can use one of the color schemes offered. I'll bring i
 > '#BA9434', '#FFE899', '#FFAC47', '#FF813D', '#E55730', '#BA9948', '#A38B3C', '#A36E2E', '#A35327', '#92381F'
 
 #### How to use?
-```<ngx-donut-chart [width]="800"
+```
+<ngx-donut-chart [width]="800"
 [data]="donutChartData" colorScheme="colorful"></ngx-donut-chart>
 ```
 <br/>
