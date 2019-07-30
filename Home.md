@@ -18,5 +18,8 @@ Started out initially as an interesting way to pass time, NgxBeautifulCharts tur
 * Gantt Chart
 * Timeline Chart
 
+# Chart Colors
+Check out how to color your charts [here](https://github.com/snowPu/ngx-beautiful-charts/wiki/Chart-Colors).
+
 # [What's next?](https://github.com/snowPu/ngx-beautiful-charts/wiki/What's-next%3F)
 
