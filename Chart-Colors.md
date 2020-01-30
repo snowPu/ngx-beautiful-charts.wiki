@@ -4,7 +4,7 @@ For all charts, you can use any of the coloring techniques as mentioned below.
 
 For any of the charts you can use one of the color schemes offered. I'll bring in more color schemes. Please feel free to recommend more :)
 
-#### colorful
+#### colorful [default]
 > '#EAC435', '#345995', '#03CEA4', '#FF6B6B', '#CA1551', '#3A3335', '#FFE19C', '#C1FFF2', '#511730', '#8789C0'
 
 #### cool
